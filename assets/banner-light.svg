@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Prashishya Parajuli — frontend developer in Kathmandu, Nepal">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#131b0f" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1280" height="340" fill="url(#fade)"/>
+    </mask>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="1120" cy="10" r="520">
+      <stop offset="0" stop-color="#b9e63f" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#b9e63f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="card">
+      <rect width="1280" height="340" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="340" fill="#f2f4ec"/>
+    <rect width="1280" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1280" height="340" fill="url(#glow)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="17.25" fill="none" stroke="#131b0f" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- location motif -->
+  <g fill="none">
+    <circle cx="1066" cy="176" r="86" stroke="#131b0f" stroke-opacity="0.16" stroke-width="1.5"/>
+    <path d="M1066 90 A86 86 0 0 1 1152 176" stroke="#6f9c10" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="1066" cy="176" r="58" stroke="#6f9c10" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+  </g>
+  <g stroke="#131b0f" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round">
+    <path d="M1066 82V74"/>
+    <path d="M1066 270V278"/>
+    <path d="M1160 176H1168"/>
+    <path d="M972 176H964"/>
+    <path d="M1132.5 109.5l2.8-2.8"/>
+    <path d="M1132.5 242.5l2.8 2.8"/>
+    <path d="M999.5 242.5l-2.8 2.8"/>
+    <path d="M999.5 109.5l-2.8-2.8"/>
+  </g>
+  <circle cx="1066" cy="176" r="12" fill="#a9d62e" fill-opacity="0.55" filter="url(#soft)"/>
+  <circle cx="1066" cy="176" r="20" fill="#a9d62e" fill-opacity="0.22"/>
+  <circle cx="1066" cy="176" r="6.5" fill="#6f9c10"/>
+
+  <!-- kicker -->
+  <circle cx="70" cy="73" r="4.5" fill="#6f9c10"/>
+  <text x="86" y="78" font-family="'Cascadia Mono','JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="15.5" font-weight="600" fill="#415b00">
+    <tspan font-family="'Nirmala UI','Noto Sans Devanagari','Kohinoor Devanagari','Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="0">नमस्ते</tspan>
+    <tspan dx="12" letter-spacing="2.2">/  frontend developer · kathmandu, nepal</tspan>
+  </text>
+
+  <!-- name -->
+  <text x="62" y="190" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="-2.5" fill="#12170f">Prashishya Parajuli<tspan fill="#6f9c10">.</tspan></text>
+
+  <!-- subline -->
+  <text x="64" y="238" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#47503f">I build clean interfaces, small browser tools, and games for the fun of it.</text>
+
+  <!-- status bar -->
+  <line x1="64" y1="282" x2="1216" y2="282" stroke="#131b0f" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="70.5" cy="310" r="4" fill="#6f9c10"/>
+  <text x="84" y="315" font-family="'Cascadia Mono','JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="14.5" fill="#65705e" letter-spacing="0.4">currently building nepal-yatra</text>
+  <text x="1216" y="315" text-anchor="end" font-family="'Cascadia Mono','JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="14.5" font-weight="600" fill="#415b00" letter-spacing="0.4">prashishya.com.np</text>
+</svg>
